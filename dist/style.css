@@ -1,29 +1,58 @@
-h1{
-  border-color: #d3e644;
-  border-style: dashed;
+/* Page container */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
 }
 
-table {
-  border-collapse: collapse;
+/* Images */
+img {
+  width: 300px;
+  display: block;
+  margin: 12px 0;
+}
+
+/* Article title */
+h1 {
+  padding: 5px;
+  font-family: Arial;
+  font-size: 24px;
+  color: white;
+  background-color: red;
+  margin: 10px 0 20px 0;
+}
+
+/* Author and date */
+#author-name-and-date {
+  font-family: Arial;
+  font-size: 12px;
+  color: gray;
+  margin-bottom: 12px;
+}
+
+/* Article text */
+p,
+ol {
+  font-family: "Times New Roman";
+  font-size: 16px;
+  color: DarkSlateGray;
+  margin: 16px 0;
+  line-height: 1.4;
+}
+
+/* List spacing */
+ol {
+  padding-left: 20px;
+}
+
+/* Share links */
+a {
+  font-family: Arial;
+  font-size: 12px;
+  color: blue;
+}
+
+/* Divider */
+hr {
   width: 100%;
-  margin-bottom: 20px;
-}
-
-th, td {
-  padding: 12px 15px;
-  text-align: left;
-  border-bottom: 1px solid #ddd;
-}
-
-th {
-  background-color: #f2f2f2;
-  font-weight: bold;
-}
-
-tbody tr:nth-child(even) {
-  background-color: #f9f9f9;
-}
-
-tbody tr:hover {
-  background-color: #e9e9e9;
+  margin: 30px 0;
 }
